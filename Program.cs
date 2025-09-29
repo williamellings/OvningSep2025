@@ -82,8 +82,8 @@
             Console.ReadLine(); 
 
 
-            Console.ForegroundColor = ConsoleColor.Yellow;
-            Console.BackgroundColor = ConsoleColor.Red;
+            Console.ForegroundColor = ConsoleColor.Yellow; //Text färg 
+            Console.BackgroundColor = ConsoleColor.Red; //backgrunds färg bakom texten då
             Console.WriteLine("GULT med röd bakgrund");
 
             Console.ReadLine();
