@@ -58,7 +58,7 @@
 
             Console.WriteLine("Nästa tal");
 
-            int Tal2 = Convert.ToInt32(Console.ReadLine()); //
+            int Tal2 = Convert.ToInt32(Console.ReadLine()); //tar om användarens input
 
             int summa = Tal1 + Tal2; //adderar dem båda talen
             int produkt = Tal1 * Tal2; // gånger varandra 
